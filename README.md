@@ -1,3 +1,5 @@
-Hi, I'm Jatin, a Software Engineering student at Delhi Technological University, based in Delhi. I enjoy building useful things, solving problems and turning ideas into reality. I'm always curious to learn, explore new ideas and connect with people who share similar interests.
+I'm Jatin, a Software Engineering student at Delhi Technological University with a strong interest in AI research, particularly Large Language Models (LLMs), model evaluation, reliability and responsible AI.
 
-Feel free to explore my projects. I hope you find something interesting! Always happy to connect, collaborate and exchange ideas.
+I enjoy exploring how AI systems work, evaluating their capabilities and limitations, and building practical applications that address real-world problems. I'm particularly interested in making AI systems more reliable, accessible and useful.
+
+Feel free to explore my projects and research work. I hope you find something interesting! Always happy to connect, collaborate and exchange ideas.
